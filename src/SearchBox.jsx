@@ -34,7 +34,7 @@ export default function SearchBox({updateInfo}){
 
 
 
-    let handleChange=(event)=>{
+    let handleChang=(event)=>{
         setCity(event.target.value);
     };
 
@@ -59,7 +59,7 @@ export default function SearchBox({updateInfo}){
              label="City Name" 
              variant="outlined" 
              required value={city} 
-             onChange={handleChange}/>
+             onChange={handleChang}/>
 
              <br></br>
              <br></br>
